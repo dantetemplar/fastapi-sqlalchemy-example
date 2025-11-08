@@ -1,0 +1,19 @@
+[project]
+name = "fastapi-sqlalchemy-example"
+version = "0.1.0"
+description = "FastAPI + SQLAlchemy example"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "asyncpg>=0.30.0",
+    "fastapi>=0.121.0",
+    "ruff>=0.14.4",
+    "sqlalchemy>=2.0.44",
+    "uvicorn>=0.38.0",
+]
+
+[tool.ruff]
+line-length = 120
+lint.extend-select = ["I", "UP", "PL"]
+lint.extend-ignore = ["PLC0415", "PLR"]
+target-version = "py313"
